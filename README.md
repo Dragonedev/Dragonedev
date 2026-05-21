@@ -1,7 +1,7 @@
 <h1 align="center">Eduardo Dragone</h1>
 
 <p align="center">
-💻 Desenvolvedor Backend em formação | ☕ Java & Spring Boot | 🚀 Engenharia de Software
+💻 Backend Development Student | ☕ Java & Spring Boot
 </p>
 
 <p align="center">
@@ -15,9 +15,8 @@
 🎓 Graduando em Engenharia de Software na UCSAL  
 ☕ Focado em desenvolvimento backend com Java e Spring Boot  
 🗄️ Estudando APIs REST, SQL e modelagem de banco de dados  
-📚 Experiência acadêmica em lógica de programação e resolução de problemas  
-🚀 Buscando minha primeira oportunidade como desenvolvedor backend  
-🎯 Interesse em engenharia de software, arquitetura backend e boas práticas
+📚 Experiência acadêmica em hackathons, maratonas de programação, cursos de extensão, monitoria e ensino autônomo de lógica de programação
+🎯 Engenharia de software, arquitetura backend e boas práticas de desenvolvimento
 
 ---
 
@@ -64,7 +63,3 @@
 </p>
 
 ---
-
-## 🚀 Objetivo
-
-Atuar como desenvolvedor backend, criando soluções escaláveis e eficientes com foco em boas práticas, aprendizado contínuo e evolução profissional.
