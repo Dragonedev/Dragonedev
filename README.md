@@ -56,20 +56,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-or
 
 ---
 
-## 📊 Estatísticas GitHub
-
-<div align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Dragonedev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dragonedev&layout=compact&langs_count=7&theme=tokyonight"/>
-
-</div>
-
----
-
 ## 🧠 Conhecimentos
 
 - Desenvolvimento Backend
